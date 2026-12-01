@@ -1,12 +1,37 @@
 {
-  "updated_at": "2026-12-01 08:14",
+  "updated_at": "2026-12-02 00:26",
   "ongoing_count": 3,
   "upcoming_count": 0,
   "history_count": 17,
   "ongoing": [
     {
-      "id": 7626,
+      "id": 7655,
       "index": 0,
+      "title": "《单挑荒野》大会员点映会",
+      "types": [
+        3
+      ],
+      "type": 3,
+      "type_name": "主创互动",
+      "color": "#100603",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/kt/de688abab66e080b39c9554641e34a384ea3de7e.png",
+      "cover_title": "活动时间",
+      "link": "https://m.bilibili.com/doria/view-movie.html?aid=sunahvsyus",
+      "date": 1796724000,
+      "city": "北京、上海、杭州、武汉",
+      "state": 2,
+      "start_time": 1796011200,
+      "end_time": 1796356800,
+      "movie_reservation_state": false,
+      "activity_code": "sunahvsyus",
+      "register_info_share_link": "https://www.bilibili.com/blackboard/era/7y5sGVO9X7XEnjut.html",
+      "image": "",
+      "sub_image": "",
+      "time_range": ""
+    },
+    {
+      "id": 7626,
+      "index": 1,
       "title": "复联5大会员点映会",
       "types": [
         5,
@@ -31,31 +56,6 @@
       "time_range": ""
     },
     {
-      "id": 7655,
-      "index": 1,
-      "title": "《单挑荒野》大会员点映会",
-      "types": [
-        3
-      ],
-      "type": 3,
-      "type_name": "主创互动",
-      "color": "#100603",
-      "cover": "https://i0.hdslb.com/bfs/bangumi/kt/de688abab66e080b39c9554641e34a384ea3de7e.png",
-      "cover_title": "活动时间",
-      "link": "https://m.bilibili.com/doria/view-movie.html?aid=sunahvsyus",
-      "date": 1796724000,
-      "city": "北京、上海、杭州、武汉",
-      "state": 2,
-      "start_time": 1796011200,
-      "end_time": 1796356800,
-      "movie_reservation_state": false,
-      "activity_code": "sunahvsyus",
-      "register_info_share_link": "https://www.bilibili.com/blackboard/era/7y5sGVO9X7XEnjut.html",
-      "image": "",
-      "sub_image": "",
-      "time_range": ""
-    },
-    {
       "id": 7606,
       "index": 2,
       "title": "《镇魂街》大会员点映会",
@@ -71,7 +71,7 @@
       "link": "https://m.bilibili.com/doria/view-movie.html?aid=nbmcktcikn",
       "date": 1796464800,
       "city": "上海、北京、广州、深圳、杭州、西安",
-      "state": 2,
+      "state": 5,
       "start_time": 1795147200,
       "end_time": 1796097600,
       "movie_reservation_state": false,

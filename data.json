@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16 00:56",
-  "ongoing_count": 3,
+  "updated_at": "2026-12-16 15:52",
+  "ongoing_count": 2,
   "upcoming_count": 0,
-  "history_count": 17,
+  "history_count": 18,
   "ongoing": [
     {
       "id": 7692,
@@ -55,39 +55,13 @@
       "image": "",
       "sub_image": "",
       "time_range": ""
-    },
-    {
-      "id": 7626,
-      "index": 2,
-      "title": "复联5大会员点映会",
-      "types": [
-        5,
-        100
-      ],
-      "type": 5,
-      "type_name": "全国多城",
-      "color": "#1c1e16",
-      "cover": "https://i0.hdslb.com/bfs/bangumi/kt/8743ba0dfc0bc9d1a252184119025f74e2e6f0a0.jpg",
-      "cover_title": "活动时间",
-      "link": "https://www.bilibili.com/blackboard/era/oxObujqWf3zPkZDc.html",
-      "date": 1797418800,
-      "city": "上海，南京，重庆，长沙，西安",
-      "state": 5,
-      "start_time": 1795665600,
-      "end_time": 1797048000,
-      "movie_reservation_state": false,
-      "activity_code": "lytopnvrmk",
-      "register_info_share_link": "https://www.bilibili.com/blackboard/era/oxObujqWf3zPkZDc.html",
-      "image": "",
-      "sub_image": "",
-      "time_range": ""
     }
   ],
   "upcoming": [],
   "history": [
     {
       "id": 7571,
-      "index": 3,
+      "index": 2,
       "title": "BLG大会员总决赛线下专属观赛团",
       "types": [
         5,
@@ -113,7 +87,7 @@
     },
     {
       "id": 7536,
-      "index": 4,
+      "index": 3,
       "title": "《人生一串4》大会员点映会",
       "types": [
         5,
@@ -139,7 +113,7 @@
     },
     {
       "id": 7402,
-      "index": 5,
+      "index": 4,
       "title": "《牧神记》大会员点映会",
       "types": [
         3,
@@ -165,7 +139,7 @@
     },
     {
       "id": 7400,
-      "index": 6,
+      "index": 5,
       "title": "《三国第一部：争洛阳》大会员点映会",
       "types": [
         5,
@@ -191,7 +165,7 @@
     },
     {
       "id": 7395,
-      "index": 7,
+      "index": 6,
       "title": "《生化危机：爆发夜》大会员点映会",
       "types": [
         5,
@@ -217,7 +191,7 @@
     },
     {
       "id": 7339,
-      "index": 8,
+      "index": 7,
       "title": "《长生契》大会员点映会",
       "types": [
         3
@@ -242,7 +216,7 @@
     },
     {
       "id": 7340,
-      "index": 9,
+      "index": 8,
       "title": "《复仇者联盟4：终局之战》大会员点映会",
       "types": [
         5,
@@ -268,7 +242,7 @@
     },
     {
       "id": 7244,
-      "index": 10,
+      "index": 9,
       "title": "《生命奇观2》大会员点映会",
       "types": [
         5,
@@ -294,7 +268,7 @@
     },
     {
       "id": 7186,
-      "index": 11,
+      "index": 10,
       "title": "《怒之杀》大会员点映会",
       "types": [
         5,
@@ -320,7 +294,7 @@
     },
     {
       "id": 7105,
-      "index": 12,
+      "index": 11,
       "title": "《大唐妖探》大会员点映会",
       "types": [
         5,
@@ -346,7 +320,7 @@
     },
     {
       "id": 7038,
-      "index": 13,
+      "index": 12,
       "title": "《奥德赛》大会员点映会",
       "types": [
         5,
@@ -372,7 +346,7 @@
     },
     {
       "id": 7015,
-      "index": 14,
+      "index": 13,
       "title": "《时光代理人》第三季PART ONE 大会员点映会",
       "types": [
         5,
@@ -398,7 +372,7 @@
     },
     {
       "id": 6990,
-      "index": 15,
+      "index": 14,
       "title": "《昭阳公主》超大专属主创见面会",
       "types": [
         3,
@@ -424,7 +398,7 @@
     },
     {
       "id": 6864,
-      "index": 16,
+      "index": 15,
       "title": "《记忆管理局》大会员点映会",
       "types": [
         5,
@@ -450,7 +424,7 @@
     },
     {
       "id": 6916,
-      "index": 17,
+      "index": 16,
       "title": "《恐怖游轮》大会员点映会",
       "types": [
         5
@@ -475,7 +449,7 @@
     },
     {
       "id": 6845,
-      "index": 18,
+      "index": 17,
       "title": "《海洋奇缘：启航》大会员点映会",
       "types": [
         5
@@ -500,7 +474,7 @@
     },
     {
       "id": 6784,
-      "index": 19,
+      "index": 18,
       "title": "《心间错》超级大会员专属主创见面会",
       "types": [
         3,
@@ -520,6 +494,32 @@
       "movie_reservation_state": false,
       "activity_code": "tihmbgwqpt",
       "register_info_share_link": "https://www.bilibili.com/blackboard/era/MOqzodm65oTeIZQ2.html",
+      "image": "",
+      "sub_image": "",
+      "time_range": ""
+    },
+    {
+      "id": 6772,
+      "index": 19,
+      "title": "《神奇数字马戏团》大会员点映会",
+      "types": [
+        9,
+        100
+      ],
+      "type": 9,
+      "type_name": "特邀观影",
+      "color": "#140d10",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/kt/9183ca6f448a08aca303ae8ba4d09043fcdc6755.jpg",
+      "cover_title": "活动时间",
+      "link": "https://www.bilibili.com/opus/1216695517638033410?spm_id_from=333.1387.0.0",
+      "date": 1781852400,
+      "city": "上海、北京、深圳",
+      "state": 4,
+      "start_time": 1781085600,
+      "end_time": 1781496000,
+      "movie_reservation_state": false,
+      "activity_code": "eanlsygyzk",
+      "register_info_share_link": "https://www.bilibili.com/blackboard/era/fIDPCfKiiNSPpus2.html",
       "image": "",
       "sub_image": "",
       "time_range": ""

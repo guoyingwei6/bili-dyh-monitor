@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 07:51",
+  "updated_at": "2026-12-30 13:00",
   "ongoing_count": 3,
   "upcoming_count": 0,
   "history_count": 17,
@@ -46,7 +46,7 @@
       "link": "https://www.bilibili.com/opus/1287178507992956928?spm_id_from=333.1365.0.0",
       "date": 1798803000,
       "city": "上海",
-      "state": 2,
+      "state": 5,
       "start_time": 1798531200,
       "end_time": 1798603200,
       "movie_reservation_state": false,

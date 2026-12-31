@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31 16:20",
-  "ongoing_count": 4,
+  "updated_at": "2027-01-01 00:38",
+  "ongoing_count": 3,
   "upcoming_count": 0,
-  "history_count": 16,
+  "history_count": 17,
   "ongoing": [
     {
       "id": 7715,
@@ -20,7 +20,7 @@
       "link": "https://www.bilibili.com/blackboard/era/2026UP100.html",
       "date": 1800180000,
       "city": "上海",
-      "state": 2,
+      "state": 5,
       "start_time": 1797505200,
       "end_time": 1798732799,
       "movie_reservation_state": false,
@@ -81,39 +81,13 @@
       "image": "",
       "sub_image": "",
       "time_range": ""
-    },
-    {
-      "id": 7726,
-      "index": 3,
-      "title": "最美的夜大会员十城观影团",
-      "types": [
-        5,
-        100
-      ],
-      "type": 5,
-      "type_name": "全国多城",
-      "color": "#371f23",
-      "cover": "https://i0.hdslb.com/bfs/bangumi/kt/d7c9cf6e9e42b427952f2dff754c13447172dd85.png",
-      "cover_title": "活动时间",
-      "link": "https://www.bilibili.com/blackboard/era/cqsqeBEpBKyh7n1V.html",
-      "date": 1798716600,
-      "city": "上海、广州、北京、成都、南京、西安、深圳、杭州、长沙、武汉",
-      "state": 5,
-      "start_time": 1797825600,
-      "end_time": 1798084800,
-      "movie_reservation_state": false,
-      "activity_code": "sabeevnvut",
-      "register_info_share_link": "https://www.bilibili.com/blackboard/era/cqsqeBEpBKyh7n1V.html",
-      "image": "",
-      "sub_image": "",
-      "time_range": ""
     }
   ],
   "upcoming": [],
   "history": [
     {
       "id": 7665,
-      "index": 4,
+      "index": 3,
       "title": "《三体》千人点映会",
       "types": [
         3,
@@ -139,7 +113,7 @@
     },
     {
       "id": 7655,
-      "index": 5,
+      "index": 4,
       "title": "《单挑荒野》大会员点映会",
       "types": [
         3
@@ -164,7 +138,7 @@
     },
     {
       "id": 7606,
-      "index": 6,
+      "index": 5,
       "title": "《镇魂街》大会员点映会",
       "types": [
         3,
@@ -190,7 +164,7 @@
     },
     {
       "id": 7563,
-      "index": 7,
+      "index": 6,
       "title": "《魔法秘境》大会员点映会",
       "types": [
         5,
@@ -216,7 +190,7 @@
     },
     {
       "id": 7571,
-      "index": 8,
+      "index": 7,
       "title": "BLG大会员总决赛线下专属观赛团",
       "types": [
         5,
@@ -242,7 +216,7 @@
     },
     {
       "id": 7536,
-      "index": 9,
+      "index": 8,
       "title": "《人生一串4》大会员点映会",
       "types": [
         5,
@@ -268,7 +242,7 @@
     },
     {
       "id": 7402,
-      "index": 10,
+      "index": 9,
       "title": "《牧神记》大会员点映会",
       "types": [
         3,
@@ -294,7 +268,7 @@
     },
     {
       "id": 7400,
-      "index": 11,
+      "index": 10,
       "title": "《三国第一部：争洛阳》大会员点映会",
       "types": [
         5,
@@ -320,7 +294,7 @@
     },
     {
       "id": 7395,
-      "index": 12,
+      "index": 11,
       "title": "《生化危机：爆发夜》大会员点映会",
       "types": [
         5,
@@ -346,7 +320,7 @@
     },
     {
       "id": 7339,
-      "index": 13,
+      "index": 12,
       "title": "《长生契》大会员点映会",
       "types": [
         3
@@ -371,7 +345,7 @@
     },
     {
       "id": 7340,
-      "index": 14,
+      "index": 13,
       "title": "《复仇者联盟4：终局之战》大会员点映会",
       "types": [
         5,
@@ -397,7 +371,7 @@
     },
     {
       "id": 7244,
-      "index": 15,
+      "index": 14,
       "title": "《生命奇观2》大会员点映会",
       "types": [
         5,
@@ -423,7 +397,7 @@
     },
     {
       "id": 7186,
-      "index": 16,
+      "index": 15,
       "title": "《怒之杀》大会员点映会",
       "types": [
         5,
@@ -449,7 +423,7 @@
     },
     {
       "id": 7105,
-      "index": 17,
+      "index": 16,
       "title": "《大唐妖探》大会员点映会",
       "types": [
         5,
@@ -475,7 +449,7 @@
     },
     {
       "id": 7038,
-      "index": 18,
+      "index": 17,
       "title": "《奥德赛》大会员点映会",
       "types": [
         5,
@@ -501,7 +475,7 @@
     },
     {
       "id": 7015,
-      "index": 19,
+      "index": 18,
       "title": "《时光代理人》第三季PART ONE 大会员点映会",
       "types": [
         5,
@@ -521,6 +495,32 @@
       "movie_reservation_state": false,
       "activity_code": "rjgwkeehqh",
       "register_info_share_link": "https://www.bilibili.com/blackboard/era/Nh3RF7yoajY0Yjb9.html",
+      "image": "",
+      "sub_image": "",
+      "time_range": ""
+    },
+    {
+      "id": 6990,
+      "index": 19,
+      "title": "《昭阳公主》超大专属主创见面会",
+      "types": [
+        3,
+        100
+      ],
+      "type": 3,
+      "type_name": "主创互动",
+      "color": "#6b546e",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/kt/c860a9d6e08dd123e5dd9e21aedcac4d15a11733.png",
+      "cover_title": "活动时间",
+      "link": "https://www.bilibili.com/video/BV1DQ3x6XE1y/?spm_id_from=333.1387.homepage.video_card.click&vd_source=0caae538bb206efc600276a87f51c8f8",
+      "date": 1784878200,
+      "city": "北京",
+      "state": 4,
+      "start_time": 1784347200,
+      "end_time": 1784606400,
+      "movie_reservation_state": false,
+      "activity_code": "gydtopawua",
+      "register_info_share_link": "https://www.bilibili.com/blackboard/era/MXCH2YJfBhAwWQ0e.html",
       "image": "",
       "sub_image": "",
       "time_range": ""
